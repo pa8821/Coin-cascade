@@ -30,8 +30,8 @@ and AdMob's interstitial guidance — apps that show ads too often or unexpected
 ad serving limited or the app removed.
 
 ## Build
-Every push builds debug + release APKs on GitHub Actions — download them from the
-workflow run's **Artifacts**. Locally: open in Android Studio, or `./gradlew assembleDebug`.
+Every push to `main` builds the APK and publishes it to the **latest** GitHub Release —
+open Releases → latest → `coin-cascade.apk` on your phone to install. Locally: `./gradlew assembleDebug`.
 
 The release build is signed with the debug key so it installs anywhere; use your own
 keystore before publishing to the Play Store.
